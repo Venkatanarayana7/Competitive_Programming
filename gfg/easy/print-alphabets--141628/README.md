@@ -26,7 +26,7 @@ Explanation: Printed alphabets from h to u.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-01T08:56:30.127Z  
+**Submitted:** 2026-12-01T08:56:40.240Z  
 
 ```py
 def alphabets(c1: str, c2: str) -> None:
